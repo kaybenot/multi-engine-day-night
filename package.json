@@ -1,0 +1,16 @@
+{
+  "id": "com.kaybenot.day-night",
+  "displayName": "Day and Night",
+  "version": "1.0.0",
+  "engine": "0.6.0",
+  "description": "A clock of the game world that every player sees the same, a sun and a moon that follow it, and events when day and night begin.",
+  "category": "Gameplay",
+  "author": "kaybenot",
+  "license": "MIT",
+  "url": "https://github.com/kaybenot/multi-engine-day-night",
+  "dependencies": { "me.netcode": ">=0.4.0", "me.rendering": ">=0.4.0" },
+  "contexts": ["server", "client", "editor"],
+  "samples": [
+    { "displayName": "Street Lamps", "description": "A day that lasts a minute and a street whose lamps are lit from dusk to dawn.", "path": "Samples~/StreetLamps" }
+  ]
+}
